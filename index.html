@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trevo Ride-Hailing - Home</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="navbar">
+        <div class="logo">TREVO</div>
+        <nav>
+            <a href="#" onclick="alert('Redirecting to Host/Driver Registration Page...')">Host / Driver</a>
+            
+            <a href="#" onclick="alert('Redirecting to About Us Page...')">About Us</a>
+            
+            <button class="login-btn" onclick="alert('Redirecting to Sign In Page...')">Sign In</button>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="booking-section">
+            <h1>Ride Easy. Book Fast.</h1>
+            <p>Your journey starts now. Enter your pickup and drop-off locations.</p>
+            
+            <div class="booking-form">
+                <input type="text" placeholder="📍 Pickup Location" id="pickup">
+                <input type="text" placeholder="🏁 Drop-off Location" id="dropoff">
+                
+                <button class="search-btn" onclick="findRide()">Find Ride</button>
+            </div>
+
+            <div id="ride-result" class="ride-result">
+            </div>
+
+            <div class="app-links">
+                <p>Download the App:</p>
+                <img src="app-store-icon.png" alt="App Store" class="app-icon">
+                <img src="google-play-icon.png" alt="Google Play" class="app-icon">
+            </div>
+
+        </section>
+
+        <section class="map-placeholder">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d217759.99380853778!2d74.3343893!3d31.482940349999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190483e58107d9%3A0xc23abe6ccc7e2462!2sLahore!5e0!3m2!1sen!2s!4v1765643894724!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+        <section class="how-it-works">
+    <h2>How Trevo Works</h2>
+    <div class="steps-container">
+        <div class="step-card">
+            <h3>1. Book in Seconds</h3>
+            <p>Enter your pickup and drop-off locations, see the fare estimate, and hit 'Book Now'.</p>
+        </div>
+        <div class="step-card">
+            <h3>2. Meet Your Driver</h3>
+            <p>Get real-time updates on your driver's location and estimated arrival time (ETA).</p>
+        </div>
+        <div class="step-card">
+            <h3>3. Pay & Rate</h3>
+            <p>Pay easily with cash or through the app, and don't forget to rate your driver!</p>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer class="footer">
+    <div class="footer-content">
+        <div class="footer-logo">TREVO</div>
+        <div class="footer-links">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#" onclick="alert('Redirecting to About Us Page...')">About Us</a></li>
+                <li><a href="#" onclick="alert('Redirecting to Careers Page...')">Careers</a></li>
+                <li><a href="#" onclick="alert('Redirecting to Blog Page...')">Blog</a></li>
+            </ul>
+        </div>
+        <div class="footer-links">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="#" onclick="alert('Redirecting to Help Center...')">Help Center</a></li>
+                <li><a href="#" onclick="alert('Redirecting to Contact Page...')">Contact Us</a></li>
+                <li><a href="#" onclick="alert('Redirecting to Security Page...')">Security</a></li>
+            </ul>
+        </div>
+        <div class="footer-links">
+            <h3>Legal</h3>
+            <ul>
+                <li><a href="#" onclick="alert('Redirecting to Privacy Policy...')">Privacy Policy</a></li>
+                <li><a href="#" onclick="alert('Redirecting to Terms & Conditions...')">Terms & Conditions</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2025 Trevo Ride-Hailing Service. All rights reserved.</p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+/* General Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header/Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #4CAF50; /* Trevo's Main Green Color */
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #555;
+    margin-right: 20px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #4CAF50;
+}
+
+.login-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #45a049;
+}
+
+/* Main Content Layout */
+.main-content {
+    display: flex;
+    padding: 50px 5%;
+    min-height: 80vh;
+}
+
+/* Booking Section (Left Side) */
+.booking-section {
+    flex: 1;
+    padding-right: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.booking-section h1 {
+    font-size: 44px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.booking-section p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Booking Form */
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin-bottom: 30px;
+}
+
+.booking-form input {
+    padding: 15px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.search-btn {
+    background-color: #FF9800; /* Orange/Accent Color */
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-btn:hover {
+    background-color: #f57c00;
+}
+
+/* App Download Links */
+.app-links {
+    margin-top: 20px;
+}
+
+.app-links p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+.app-icon {
+    width: 130px; /* Ya jo size aap ko pasand ho */
+    height: auto;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+
+/* Map Placeholder (Right Side) */
+.map-placeholder {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.map-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    /* Yahan aap asal map image ya koi achhi placeholder image lagayen */
+    /* Abhi ke liye, yeh sirf ek image ki jagah lega */
+}
+
+/* Footer Styling */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #ccc;
+    font-size: 14px;
+}
+
+
+/* --- Mobile Responsiveness (Most Important for Trevo) --- */
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column; /* Mobile par sections upar neeche aayenge */
+        padding: 30px 5%;
+    }
+
+    .booking-section {
+        padding-right: 0;
+        text-align: center;
+        order: 2; /* Booking section neeche chala jayega */
+    }
+
+    .booking-section h1 {
+        font-size: 32px;
+    }
+
+    .map-placeholder {
+        order: 1; /* Map upar aayega */
+        margin-bottom: 30px;
+    }
+
+    .booking-form {
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .navbar nav {
+        margin-top: 10px;
+    }
+    
+    .navbar a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+}
+/* --- Ride Result Styling --- */
+.ride-result {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    max-width: 400px;
+}
+
+.ride-result h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: #4CAF50;
+}
+
+.fare-amount {
+    font-size: 28px;
+    font-weight: 700;
+    color: #FF9800; /* Orange color for fare */
+    margin: 10px 0;
+}
+
+.book-final-btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.book-final-btn:hover {
+    background-color: #45a049;
+}
+/* Styling for the Call Driver button in the final message */
+.call-btn {
+    background-color: #007bff; /* Blue color */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.call-btn:hover {
+    background-color: #0056b3;
+}
+/* --- How It Works Section Styling --- */
+.how-it-works {
+    padding: 60px 5%;
+    background-color: #f7f9fc; /* Light blue background */
+    text-align: center;
+}
+
+.how-it-works h2 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.step-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    flex-basis: 30%;
+    transition: transform 0.3s;
+}
+
+.step-card:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+}
+
+.step-card h3 {
+    color: #FF9800; /* Orange color */
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.step-card p {
+    color: #555;
+    line-height: 1.6;
+}
+/* --- Footer Styling --- */
+.footer {
+    background-color: #222;
+    color: white;
+    padding: 40px 5%;
+    font-size: 14px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #444;
+}
+
+.footer-logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #4CAF50;
+}
+
+.footer-links h3 {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #FF9800;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    color: #888;
+}
